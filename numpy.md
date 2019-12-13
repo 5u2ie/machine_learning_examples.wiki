@@ -39,5 +39,20 @@ a.dot(b) SAME AS np.inner(a,b)
 - np.linalg.eig() for 
 - np.linalg.eigh(cov) for symmetric (equal to the transpose of itself) / Hermitian matrices (equal to the conjugate transpose of itself)
 
+#### Solving linear systems
+Ax = b
+
+A - a matrix
+x - column we are trying to solve for
+b = vector of numbers
+
+solution: multiply by A(-1) (A inverse) on both sides
+
+x = np.linalg.inv(A).dot(b)
+
+--
+alternatively:
+x = np.linalg.solve(A,b)
+
 
 
